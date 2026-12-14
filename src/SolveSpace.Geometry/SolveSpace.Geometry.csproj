@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SolveSpace.Geometry</RootNamespace>
+    <Description>Geometric primitives ported from SolveSpace: vectors, quaternions, 2D points, bounding boxes, edges, triangles and rational Bezier curves.</Description>
+  </PropertyGroup>
+</Project>

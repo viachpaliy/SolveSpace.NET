@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SolveSpace.Shells</RootNamespace>
+    <Description>NURBS shells with trim curves and Boolean operations (union, difference, intersection), ported from SolveSpace (src/srf: shell.cpp, boolean.cpp, surfinter.cpp, raycast.cpp, merge.cpp).</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SolveSpace.Geometry\SolveSpace.Geometry.csproj" />
+    <ProjectReference Include="..\SolveSpace.Sketch\SolveSpace.Sketch.csproj" />
+    <ProjectReference Include="..\SolveSpace.Surfaces\SolveSpace.Surfaces.csproj" />
+  </ItemGroup>
+</Project>

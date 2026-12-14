@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SolveSpace.Sketch</RootNamespace>
+    <Description>2D sketch algorithms ported from SolveSpace: edge lists, contours, polygons, Bezier loop assembly and a Newton-Raphson geometric constraint solver.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SolveSpace.Geometry\SolveSpace.Geometry.csproj" />
+  </ItemGroup>
+</Project>

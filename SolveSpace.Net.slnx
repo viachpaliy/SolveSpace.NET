@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SolveSpace.Geometry/SolveSpace.Geometry.csproj" />
+    <Project Path="src/SolveSpace.Sketch/SolveSpace.Sketch.csproj" />
+    <Project Path="src/SolveSpace.Surfaces/SolveSpace.Surfaces.csproj" />
+    <Project Path="src/SolveSpace.Shells/SolveSpace.Shells.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SolveSpace.Tests/SolveSpace.Tests.csproj" />
+  </Folder>
+</Solution>
