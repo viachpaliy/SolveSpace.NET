@@ -1,6 +1,6 @@
 # SolveSpace.Net
 
-A modular C# (.NET 8) library ported from the geometric algorithms of SolveSpace (`src/`).
+A modular C# (.NET 8) library ported from the geometric algorithms of [SolveSpace] (https://github.com/solvespace/solvespace).
 It consists of four assemblies, each depending only on the ones before it:
 
 ```
