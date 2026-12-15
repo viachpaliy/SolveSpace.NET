@@ -172,4 +172,4 @@ Studio 17.13+). The projects can also be built individually through their `.cspr
 ## License
 
 The code is derived from SolveSpace and is therefore distributed under the terms of GPLv3 (see
-`COPYING.txt` in the repository root).
+[LICENSE](https://github.com/viachpaliy/SolveSpace.NET/blob/main/LICENSE)).

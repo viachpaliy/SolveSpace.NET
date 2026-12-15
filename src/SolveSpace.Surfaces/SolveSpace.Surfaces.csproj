@@ -1,6 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <RootNamespace>SolveSpace.Surfaces</RootNamespace>
+    <PackageId>SolveSpace.Net.Surfaces</PackageId>
     <Description>3D surface algorithms ported from SolveSpace (src/srf): rational Bezier surfaces, Newton projection and intersection, ray casting, ear-clipping and grid triangulation, meshes, and solids of extrusion and revolution.</Description>
   </PropertyGroup>
   <ItemGroup>

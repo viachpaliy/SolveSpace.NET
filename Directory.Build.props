@@ -6,7 +6,21 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <Authors>Port of SolveSpace algorithms (GPLv3)</Authors>
+    <Authors>viachpaliy</Authors>
     <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
+
+    <!-- NuGet package metadata, shared by all packable projects -->
+    <Version>0.1.0-preview1</Version>
+    <PackageProjectUrl>https://github.com/viachpaliy/SolveSpace.NET</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/viachpaliy/SolveSpace.NET.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>cad;geometry;nurbs;bezier;constraint-solver;solvespace</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)README.md" Pack="true" PackagePath="\" Visible="false" />
+  </ItemGroup>
 </Project>
